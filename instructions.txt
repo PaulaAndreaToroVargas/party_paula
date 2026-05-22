@@ -1,3 +1,5 @@
-smush avocados
-chop tomato and onion
-add lemon juicemix
+* smush avocados
+* chop tomato and onion
+* chop cilantro
+* add lemon juicemix
+* mix
